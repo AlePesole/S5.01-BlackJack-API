@@ -43,4 +43,8 @@ public class Deck {
     public boolean isEmpty() {
         return cards.isEmpty();
     }
+
+    public static Deck of(List<Card> cards) { //for test
+        return new Deck(cards);
+    }
 }
