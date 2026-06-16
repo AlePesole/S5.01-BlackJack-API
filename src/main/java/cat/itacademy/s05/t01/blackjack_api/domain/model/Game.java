@@ -37,8 +37,8 @@ public class Game {
         this.finishedAt = finishedAt;
     }
 
-    public static Game start(String playerId, Deck deck) {
-        deck.shuffle();
+    public static Game start(String playerId, Deck deck, DeckShuffler shuffler) {
+        shuffler.shuffle(deck);
 
         Hand playerHand = new Hand();
         Hand dealerHand = new Hand();
