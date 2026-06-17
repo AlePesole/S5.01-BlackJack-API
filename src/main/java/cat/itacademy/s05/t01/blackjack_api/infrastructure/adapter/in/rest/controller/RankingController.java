@@ -21,7 +21,7 @@ public class RankingController {
         this.getRanking = getRanking;
     }
 
-    @Operation(summary = "Get player ranking", description = "Returns stats derived from finished games (persisted in MySQL), ordered by wins.")
+    @Operation(summary = "Get player ranking", description = "Returns stats derived from finished games, ordered by wins.")
     @GetMapping
     public ResponseEntity<RankingResponse> getRanking() {
         var entries = getRanking.execute().stream()
