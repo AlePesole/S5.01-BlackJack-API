@@ -1,4 +1,4 @@
-package cat.itacademy.s05.t01.blackjack_api.infrastructure.event;
+package cat.itacademy.s05.t01.blackjack_api.infrastructure.adapter.out.event;
 
 import cat.itacademy.s05.t01.blackjack_api.domain.event.DomainEvent;
 import cat.itacademy.s05.t01.blackjack_api.domain.port.DomainEventPublisher;
