@@ -7,10 +7,10 @@ import cat.itacademy.s05.t01.blackjack_api.domain.port.GameRepository;
 import org.springframework.stereotype.Service;
 
 @Service
-public class GetGameUserCase {
+public class GetGameUseCase {
     private final GameRepository gameRepository;
 
-    public GetGameUserCase(GameRepository gameRepository) {
+    public GetGameUseCase(GameRepository gameRepository) {
         this.gameRepository = gameRepository;
     }
 
