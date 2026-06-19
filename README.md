@@ -17,6 +17,7 @@ A single-player Blackjack REST API built with **Java 21**, **Spring Boot 3**, **
 9. [Configuration](#configuration)
 10. [Swagger / OpenAPI](#swagger--openapi)
 11. [Running Tests](#running-tests)
+12. [Postman Examples](#postman-examples)
 
 ---
 
@@ -338,3 +339,51 @@ All errors follow [RFC 9457 Problem Details](https://www.rfc-editor.org/rfc/rfc9
 
 Integration tests use:
 - **H2 in-memory database** — no external MySQL needed.
+
+## Postman Examples
+
+### POST /games — Create new game
+
+**Method:** `POST`
+**URL:** `http://localhost:8080/games`
+**Headers:**
+```
+Content-Type: application/json
+```
+**Body:**
+```json
+{
+  "playerId": "player-1"
+}
+```
+
+---
+
+### GET /games/{gameId} — Check game status
+
+**Method:** `GET`
+**URL:** `http://localhost:8080/games/2a0ebc7a-3dbe-4f29-9385-1c5db0cbfe81`
+
+---
+
+### POST /games/{gameId}/hit — Hit
+
+**Method:** `POST`
+**URL:** `http://localhost:8080/games/2a0ebc7a-3dbe-4f29-9385-1c5db0cbfe81/hit`
+
+
+---
+
+### POST /games/{gameId}/stand — Stand
+
+**Method:** `POST`
+**URL:** `http://localhost:8080/games/2a0ebc7a-3dbe-4f29-9385-1c5db0cbfe81/stand`
+
+---
+
+### GET /ranking — Check ranking
+
+**Method:** `GET`
+**URL:** `http://localhost:8080/ranking`
+
+---
