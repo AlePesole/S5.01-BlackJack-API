@@ -362,14 +362,14 @@ Content-Type: application/json
 ### GET /games/{gameId} — Check game status
 
 **Method:** `GET`
-**URL:** `http://localhost:8080/games/2a0ebc7a-3dbe-4f29-9385-1c5db0cbfe81`
+**URL:** `http://localhost:8080/games/{gameId}`
 
 ---
 
 ### POST /games/{gameId}/hit — Hit
 
 **Method:** `POST`
-**URL:** `http://localhost:8080/games/2a0ebc7a-3dbe-4f29-9385-1c5db0cbfe81/hit`
+**URL:** `http://localhost:8080/games/{gameId}/hit`
 
 
 ---
@@ -377,7 +377,7 @@ Content-Type: application/json
 ### POST /games/{gameId}/stand — Stand
 
 **Method:** `POST`
-**URL:** `http://localhost:8080/games/2a0ebc7a-3dbe-4f29-9385-1c5db0cbfe81/stand`
+**URL:** `http://localhost:8080/games/{gameId}/stand`
 
 ---
 
