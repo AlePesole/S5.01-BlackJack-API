@@ -1,4 +1,4 @@
-# Blackjack API
+# Blackjack-API
 
 A single-player Blackjack REST API built with **Java 21**, **Spring Boot 3**, **MongoDB**, and **MySQL**, following **hexagonal architecture** (ports & adapters).
 
